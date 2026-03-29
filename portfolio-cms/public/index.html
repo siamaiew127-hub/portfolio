@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- ======= SEO META TAGS ======= -->
+<title>Md. Siam Hossen — AI Automation Specialist</title>
+<meta name="description" content="Md. Siam Hossen is an AI Automation Specialist and Freelancer from Bangladesh. Expert in n8n, Make, AI chatbots, and workflow automation." />
+<meta name="keywords" content="AI automation, n8n, Make.com, chatbot, freelancer, Bangladesh, workflow automation" />
+<meta name="author" content="Md. Siam Hossen" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://siamhossen.dev/" />
+
+<!-- ======= OPEN GRAPH ======= -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://siamhossen.dev/" />
+<meta property="og:title" content="Md. Siam Hossen — AI Automation Specialist" />
+<meta property="og:description" content="AI Automation Specialist & Freelancer. Expert in n8n, Make, AI chatbots, and workflow automation." />
+<meta property="og:image" content="https://siamhossen.dev/images/og-image.jpg" />
+
+<!-- ======= TWITTER CARD ======= -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Md. Siam Hossen — AI Automation Specialist" />
+<meta name="twitter:description" content="AI Automation Specialist & Freelancer from Bangladesh." />
+
+<!-- ======= STRUCTURED DATA ======= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Md. Siam Hossen",
+  "jobTitle": "AI Automation Specialist",
+  "url": "https://siamhossen.dev",
+  "sameAs": [],
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "BD"
+  }
+}
+</script>
+
+<!-- ======= FONTS & ICONS ======= -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<!-- ======= STYLES ======= -->
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ======= NAVBAR ======= -->
+<nav id="navbar">
+  <div class="nav-logo">Siam<span>.</span></div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="btn-theme" id="theme-toggle" aria-label="Toggle theme">
+      <i class="fas fa-moon" id="theme-icon"></i>
+    </button>
+    <a href="admin/index.html" class="btn-admin-nav">Admin</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ======= MOBILE MENU ======= -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#hero" onclick="closeMobileMenu()">Home</a>
+  <a href="#about" onclick="closeMobileMenu()">About</a>
+  <a href="#skills" onclick="closeMobileMenu()">Skills</a>
+  <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+  <a href="#services" onclick="closeMobileMenu()">Services</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+</div>
+
+<!-- ======= HERO ======= -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>Available for Freelance Work</span>
+      </div>
+      <h1 class="hero-name">
+        Hi, I'm <span class="highlight" id="hero-name">Siam Hossen</span>
+      </h1>
+      <p class="hero-role" id="hero-role">AI Automation Learner & Freelancer</p>
+      <p class="hero-desc" id="hero-bio">Building intelligent automation solutions that save time and scale businesses. Expert in n8n, Make, and AI-powered workflows.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Hire Me</a>
+        <a href="#" class="btn btn-outline" id="cv-download-btn"><i class="fas fa-download"></i> Download CV</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num" id="stat-projects">10+</div>
+          <div class="stat-label">Projects Done</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" id="stat-clients">5+</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" id="stat-exp">1+</div>
+          <div class="stat-label">Years Exp.</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-image-outer">
+        <div class="hero-image-inner" id="hero-img-container">
+          <span class="placeholder-icon"><i class="fas fa-user"></i></span>
+        </div>
+      </div>
+      <div class="hero-image-deco"></div>
+      <div class="hero-image-deco2"></div>
+      <div class="hero-social" id="hero-social-links"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= ABOUT ======= -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-block">
+        <div class="about-img-frame" id="about-img-container">
+          <span class="placeholder-icon"><i class="fas fa-user"></i></span>
+        </div>
+        <div class="about-deco-card">
+          <div class="num">100%</div>
+          <div class="lbl">Client Satisfaction</div>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Passionate About AI & Automation</h2>
+        <p class="about-text" id="about-text">I'm an AI Automation specialist who helps businesses save time and scale smarter using tools like n8n, Make, and custom AI solutions.</p>
+        <div class="about-info-grid" id="about-info-grid">
+          <div class="info-item">
+            <div class="info-label">Name</div>
+            <div class="info-value" id="about-name">Md. Siam Hossen</div>
+          </div>
+          <div class="info-item">
+            <div class="info-label">Location</div>
+            <div class="info-value" id="contact-location">Khulna, Bangladesh</div>
+          </div>
+          <div class="info-item">
+            <div class="info-label">Email</div>
+            <div class="info-value" id="contact-email">siamhossen@email.com</div>
+          </div>
+          <div class="info-item">
+            <div class="info-label">Availability</div>
+            <div class="info-value" id="about-availability">Open to Work</div>
+          </div>
+        </div>
+        <a href="#" class="btn btn-primary" id="cv-download-btn2">
+          <i class="fas fa-download"></i> Download CV
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= SKILLS ======= -->
+<section id="skills">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:60px;">
+      <span class="section-label">My Skills</span>
+      <h2 class="section-title">Technical Expertise</h2>
+      <p class="section-subtitle" style="margin:0 auto;">Tools and technologies I use to build powerful automation solutions.</p>
+    </div>
+    <div class="skills-grid" id="skills-grid">
+      <div class="loading-spinner"><i class="fas fa-spinner fa-spin"></i> Loading skills...</div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= PROJECTS ======= -->
+<section id="projects">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:60px;">
+      <span class="section-label">Portfolio</span>
+      <h2 class="section-title">Recent Projects</h2>
+      <p class="section-subtitle" style="margin:0 auto;">A selection of projects I've built and delivered for clients.</p>
+    </div>
+    <div class="projects-grid" id="projects-grid">
+      <div class="loading-spinner"><i class="fas fa-spinner fa-spin"></i> Loading projects...</div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= SERVICES ======= -->
+<section id="services">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:60px;">
+      <span class="section-label">What I Do</span>
+      <h2 class="section-title">Services I Offer</h2>
+      <p class="section-subtitle" style="margin:0 auto;">Professional automation and AI services for your business.</p>
+    </div>
+    <div class="services-grid" id="services-grid">
+      <div class="loading-spinner"><i class="fas fa-spinner fa-spin"></i> Loading services...</div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= CONTACT ======= -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p style="color:var(--text2);margin-bottom:32px;line-height:1.8;">Have a project in mind? I'd love to hear about it. Send me a message and let's build something amazing together.</p>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <div class="info-label">Email</div>
+            <div class="info-value" id="contact-email-display">siamhossen@email.com</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <div class="info-label">Location</div>
+            <div class="info-value" id="contact-location-display">Khulna, Bangladesh</div>
+          </div>
+        </div>
+        <div style="margin-top:28px;" id="contact-social-links"></div>
+      </div>
+      <div class="contact-form-wrap">
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="cf-name">Your Name *</label>
+            <input type="text" id="cf-name" class="form-input" placeholder="John Doe" required maxlength="100" />
+            <span class="form-error" id="err-name"></span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-email">Email Address *</label>
+            <input type="email" id="cf-email" class="form-input" placeholder="john@example.com" required maxlength="200" />
+            <span class="form-error" id="err-email"></span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-subject">Subject *</label>
+            <input type="text" id="cf-subject" class="form-input" placeholder="Project Inquiry" required maxlength="200" />
+            <span class="form-error" id="err-subject"></span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cf-message">Message *</label>
+            <textarea id="cf-message" class="form-textarea" placeholder="Tell me about your project..." required maxlength="2000"></textarea>
+            <span class="form-error" id="err-message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary" id="contact-submit-btn" style="width:100%;">
+            <i class="fas fa-paper-plane"></i> <span id="btn-text">Send Message</span>
+          </button>
+          <div id="form-feedback" class="form-feedback" style="display:none;"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= FOOTER ======= -->
+<footer id="footer">
+  <div class="container footer-inner">
+    <div class="footer-logo">Siam<span>.</span></div>
+    <p class="footer-copy">© <span id="footer-year"></span> Md. Siam Hossen. All rights reserved.</p>
+    <div class="footer-social" id="footer-social-links"></div>
+  </div>
+</footer>
+
+<!-- ======= TOAST ======= -->
+<div id="toast" class="toast">
+  <i class="fas fa-check-circle" id="toast-icon"></i>
+  <span id="toast-msg">Done!</span>
+</div>
+
+<!-- ======= FIREBASE SDK ======= -->
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+  import { getFirestore, collection, getDocs, addDoc, serverTimestamp, doc, getDoc } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+
+  // =============================================
+  // FIREBASE CONFIG — Replace with your own!
+  // =============================================
+  const firebaseConfig = {
+    apiKey: "YOUR_API_KEY",
+    authDomain: "YOUR_PROJECT.firebaseapp.com",
+    projectId: "YOUR_PROJECT_ID",
+    storageBucket: "YOUR_PROJECT.appspot.com",
+    messagingSenderId: "YOUR_SENDER_ID",
+    appId: "YOUR_APP_ID"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  // =============================================
+  // SANITIZE (XSS Protection)
+  // =============================================
+  function sanitize(str) {
+    if (typeof str !== 'string') return '';
+    const div = document.createElement('div');
+    div.textContent = str;
+    return div.innerHTML;
+  }
+
+  // =============================================
+  // LOAD PROFILE DATA
+  // =============================================
+  async function loadProfile() {
+    try {
+      const snap = await getDoc(doc(db, 'settings', 'profile'));
+      if (!snap.exists()) return;
+      const d = snap.data();
+
+      // Hero
+      if (d.name) document.getElementById('hero-name').textContent = d.name;
+      if (d.name) document.getElementById('about-name').textContent = d.name;
+      if (d.role) document.getElementById('hero-role').textContent = d.role;
+      if (d.bio) document.getElementById('hero-bio').textContent = d.bio;
+      if (d.aboutText) document.getElementById('about-text').textContent = d.aboutText;
+      if (d.email) {
+        document.getElementById('contact-email').textContent = d.email;
+        document.getElementById('contact-email-display').textContent = d.email;
+      }
+      if (d.location) {
+        document.getElementById('contact-location').textContent = d.location;
+        document.getElementById('contact-location-display').textContent = d.location;
+      }
+      if (d.availability) document.getElementById('about-availability').textContent = d.availability;
+      if (d.statProjects) document.getElementById('stat-projects').textContent = d.statProjects;
+      if (d.statClients) document.getElementById('stat-clients').textContent = d.statClients;
+      if (d.statExp) document.getElementById('stat-exp').textContent = d.statExp;
+      if (d.cvLink) {
+        document.getElementById('cv-download-btn').href = d.cvLink;
+        document.getElementById('cv-download-btn').target = '_blank';
+        document.getElementById('cv-download-btn2').href = d.cvLink;
+        document.getElementById('cv-download-btn2').target = '_blank';
+      }
+      if (d.profileImage) {
+        document.getElementById('hero-img-container').innerHTML = `<img src="${sanitize(d.profileImage)}" alt="${sanitize(d.name || 'Profile')}" loading="lazy" />`;
+        document.getElementById('about-img-container').innerHTML = `<img src="${sanitize(d.profileImage)}" alt="${sanitize(d.name || 'Profile')}" loading="lazy" />`;
+      }
+
+      // SEO: update meta tags dynamically
+      if (d.name && d.role) {
+        document.title = `${d.name} — ${d.role}`;
+      }
+    } catch(e) {
+      console.error('Profile load error:', e);
+    }
+  }
+
+  // =============================================
+  // LOAD SOCIAL LINKS
+  // =============================================
+  async function loadSocial() {
+    try {
+      const snap = await getDoc(doc(db, 'settings', 'social'));
+      if (!snap.exists()) return;
+      const links = snap.data().links || [];
+
+      const heroEl = document.getElementById('hero-social-links');
+      const contactEl = document.getElementById('contact-social-links');
+      const footerEl = document.getElementById('footer-social-links');
+
+      const html = links.filter(l => l.url).map(l =>
+        `<a href="${sanitize(l.url)}" target="_blank" rel="noopener noreferrer" title="${sanitize(l.label)}" class="social-link">
+          <i class="${sanitize(l.icon)}"></i>
+        </a>`
+      ).join('');
+
+      if (heroEl) heroEl.innerHTML = html;
+      if (contactEl) contactEl.innerHTML = html;
+      if (footerEl) footerEl.innerHTML = html;
+    } catch(e) {
+      console.error('Social load error:', e);
+    }
+  }
+
+  // =============================================
+  // LOAD SKILLS
+  // =============================================
+  async function loadSkills() {
+    try {
+      const snap = await getDocs(collection(db, 'skills'));
+      const grid = document.getElementById('skills-grid');
+      if (snap.empty) { grid.innerHTML = '<p style="color:var(--text3);text-align:center;">No skills added yet.</p>'; return; }
+      const skills = [];
+      snap.forEach(d => skills.push({ id: d.id, ...d.data() }));
+      skills.sort((a,b) => (a.order||0)-(b.order||0));
+
+      grid.innerHTML = skills.map(cat => `
+        <div class="skill-card fade-in">
+          <div class="skill-card-head">
+            <div class="skill-icon"><i class="${sanitize(cat.icon||'fas fa-star')}"></i></div>
+            <div class="skill-card-title">${sanitize(cat.category)}</div>
+          </div>
+          ${(cat.items||[]).map(s => `
+            <div class="skill-bar-wrap">
+              <div class="skill-bar-label"><span>${sanitize(s.name)}</span><span>${parseInt(s.level)||0}%</span></div>
+              <div class="skill-bar"><div class="skill-bar-fill" data-level="${parseInt(s.level)||0}"></div></div>
+            </div>
+          `).join('')}
+        </div>
+      `).join('');
+      setTimeout(() => {
+        document.querySelectorAll('.skill-bar-fill').forEach(bar => {
+          bar.style.width = bar.dataset.level + '%';
+        });
+      }, 300);
+      initFadeIn();
+    } catch(e) {
+      console.error('Skills load error:', e);
+    }
+  }
+
+  // =============================================
+  // LOAD PROJECTS
+  // =============================================
+  async function loadProjects() {
+    try {
+      const snap = await getDocs(collection(db, 'projects'));
+      const grid = document.getElementById('projects-grid');
+      if (snap.empty) { grid.innerHTML = '<p style="color:var(--text3);text-align:center;">No projects added yet.</p>'; return; }
+      const projects = [];
+      snap.forEach(d => projects.push({ id: d.id, ...d.data() }));
+      projects.sort((a,b) => (a.order||0)-(b.order||0));
+
+      grid.innerHTML = projects.map(p => `
+        <div class="project-card fade-in">
+          <div class="project-thumb">
+            <i class="${sanitize(p.icon||'fas fa-code')}"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              ${(p.tags||[]).map(t => `<span class="project-tag">${sanitize(t)}</span>`).join('')}
+            </div>
+            <div class="project-title">${sanitize(p.title)}</div>
+            <div class="project-desc">${sanitize(p.desc)}</div>
+            <div class="project-links">
+              ${p.github ? `<a href="${sanitize(p.github)}" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> GitHub</a>` : ''}
+              ${p.live && p.live !== '#' ? `<a href="${sanitize(p.live)}" target="_blank" rel="noopener noreferrer" class="project-link primary"><i class="fas fa-external-link-alt"></i> Live</a>` : ''}
+            </div>
+          </div>
+        </div>
+      `).join('');
+      initFadeIn();
+    } catch(e) {
+      console.error('Projects load error:', e);
+    }
+  }
+
+  // =============================================
+  // LOAD SERVICES
+  // =============================================
+  async function loadServices() {
+    try {
+      const snap = await getDocs(collection(db, 'services'));
+      const grid = document.getElementById('services-grid');
+      if (snap.empty) { grid.innerHTML = '<p style="color:var(--text3);text-align:center;">No services added yet.</p>'; return; }
+      const services = [];
+      snap.forEach(d => services.push({ id: d.id, ...d.data() }));
+      services.sort((a,b) => (a.order||0)-(b.order||0));
+
+      grid.innerHTML = services.map(s => `
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="${sanitize(s.icon||'fas fa-star')}"></i></div>
+          <div class="service-title">${sanitize(s.title)}</div>
+          <div class="service-desc">${sanitize(s.desc)}</div>
+        </div>
+      `).join('');
+      initFadeIn();
+    } catch(e) {
+      console.error('Services load error:', e);
+    }
+  }
+
+  // =============================================
+  // CONTACT FORM — with Validation & Firestore save
+  // =============================================
+  function validateEmail(email) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  }
+
+  function showError(id, msg) {
+    const el = document.getElementById(id);
+    if (el) { el.textContent = msg; el.style.display = msg ? 'block' : 'none'; }
+  }
+
+  document.getElementById('contact-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    let valid = true;
+
+    const name = document.getElementById('cf-name').value.trim();
+    const email = document.getElementById('cf-email').value.trim();
+    const subject = document.getElementById('cf-subject').value.trim();
+    const message = document.getElementById('cf-message').value.trim();
+
+    // Reset errors
+    ['err-name','err-email','err-subject','err-message'].forEach(id => showError(id, ''));
+
+    if (!name || name.length < 2) { showError('err-name', 'Name must be at least 2 characters.'); valid = false; }
+    if (!email || !validateEmail(email)) { showError('err-email', 'Please enter a valid email address.'); valid = false; }
+    if (!subject || subject.length < 3) { showError('err-subject', 'Subject must be at least 3 characters.'); valid = false; }
+    if (!message || message.length < 10) { showError('err-message', 'Message must be at least 10 characters.'); valid = false; }
+
+    if (!valid) return;
+
+    const btn = document.getElementById('contact-submit-btn');
+    const btnText = document.getElementById('btn-text');
+    btn.disabled = true;
+    btnText.textContent = 'Sending...';
+
+    try {
+      await addDoc(collection(db, 'messages'), {
+        name: name.substring(0, 100),
+        email: email.substring(0, 200),
+        subject: subject.substring(0, 200),
+        message: message.substring(0, 2000),
+        read: false,
+        timestamp: serverTimestamp()
+      });
+
+      document.getElementById('contact-form').reset();
+      const fb = document.getElementById('form-feedback');
+      fb.style.display = 'block';
+      fb.className = 'form-feedback success';
+      fb.innerHTML = '<i class="fas fa-check-circle"></i> Message sent! I\'ll get back to you soon.';
+      setTimeout(() => { fb.style.display = 'none'; }, 5000);
+    } catch(err) {
+      console.error('Contact form error:', err);
+      const fb = document.getElementById('form-feedback');
+      fb.style.display = 'block';
+      fb.className = 'form-feedback error';
+      fb.innerHTML = '<i class="fas fa-exclamation-circle"></i> Failed to send. Please try again.';
+    }
+
+    btn.disabled = false;
+    btnText.textContent = 'Send Message';
+  });
+
+  // =============================================
+  // FADE IN SCROLL ANIMATION
+  // =============================================
+  function initFadeIn() {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in:not(.visible)').forEach(el => obs.observe(el));
+  }
+
+  // =============================================
+  // THEME TOGGLE
+  // =============================================
+  function initTheme() {
+    const saved = localStorage.getItem('siam_theme') || 'light';
+    document.documentElement.setAttribute('data-theme', saved);
+    document.getElementById('theme-icon').className = saved === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+  }
+  document.getElementById('theme-toggle').addEventListener('click', () => {
+    const cur = document.documentElement.getAttribute('data-theme');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    document.getElementById('theme-icon').className = next === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+    localStorage.setItem('siam_theme', next);
+  });
+
+  // ======= MOBILE MENU =======
+  document.getElementById('hamburger').addEventListener('click', () => {
+    document.getElementById('mobile-menu').classList.toggle('open');
+  });
+
+  // ======= FOOTER YEAR =======
+  document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+  // ======= INIT =======
+  initTheme();
+  loadProfile();
+  loadSocial();
+  loadSkills();
+  loadProjects();
+  loadServices();
+</script>
+
+</body>
+</html>
